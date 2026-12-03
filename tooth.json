@@ -8,7 +8,8 @@
     "description": "Shader pack manager & custom shader settings UI for Minecraft Bedrock (RenderDragon) on LeviLamina",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ]
   },
   "variants": [
